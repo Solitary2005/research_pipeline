@@ -5,7 +5,7 @@ title: "Dexterous Grasp Daily"
 
 # Dexterous Grasp — Daily Paper Digest
 
-All 10 papers in the collection. [📌 View favorites]({{ site.baseurl }}/favorites/) for archived papers.
+All 9 papers in the collection. [📌 View favorites]({{ site.baseurl }}/favorites/) for archived papers.
 
 
 ## [Transformer Transformer: A Unified Model for Motion-Conditioned Robot Co-design]({{ site.baseurl }}/papers/manual-20260730-transformer-transformer-a-unified-model/)
@@ -65,16 +65,6 @@ Human interaction with physical objects relies on a combination of dexterity and
 Dexterous functional grasping is critical for robotic tool use, yet current dexterous hands exhibit substantial morphological diversity. This hardware heterogeneity makes cross-embodiment functional grasping a fundamental but largely unexplored problem. Existing functional grasping methods use retar...
 
 [Read more →]({{ site.baseurl }}/papers/2611.29195/)
-
----
-
-## [Task2Hand: A Contact-Grounded Skill for Parametric Dexterous-Hand Morphology Design]({{ site.baseurl }}/papers/2611.27967/)
-
-**2026-11-20** · Haoyang Wang et al. 
-
-Dexterous hand design demands repeated expert work across geometry, robot-description code, collision debugging, grasp initialization, and policy training. We present Task2Hand, a Skill: a specification package that turns a functional manipulation brief into a parameterized hand model and routes eve...
-
-[Read more →]({{ site.baseurl }}/papers/2611.27967/)
 
 ---
 
