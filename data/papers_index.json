@@ -148,5 +148,99 @@
     "interesting": false,
     "has_summary": false,
     "has_podcast": false
+  },
+  "2612.03255": {
+    "arxiv_id": "2612.03255",
+    "title": "Grasp Any Region v2: Generalist Multimodal Region Experts at Scale",
+    "abstract": "Multimodal large language models (MLLMs) describe whole images well but remain unreliable about specific regions, especially in cluttered scenes or across interacting objects. Our conference work, Grasp Any Region (GAR), enables region-level captioning and reasoning via RoI-aligned feature replay. However, its training data contains noisy captions, while the model requires custom vision modules and suffers from catastrophic forgetting of general skills. In this paper, we address these limitations in two steps. First, we present GAR-v2, a dedicated expert for mask-based region understanding. We train it on a 2M regional dataset built by filtering mislabeled or out-of-mask captions and expanding multi-region reasoning data. Then, to avoid custom vision modules and catastrophic forgetting, we distill GAR-v2 into an original general-purpose MLLM, GAR-Lite, via privileged dual-teacher on-policy distillation. GAR-Lite generates responses from boxes and optional crops alone. Frozen GAR-v2 supervises its regional outputs with masks and RoI features, and the original MLLM supervises general prompts. On GAR-Bench, GAR-v2-9B achieves 75.0% on both VQA and captioning, outperforming GAR-8B by 15.1% and 8.3%, respectively. Across 11 general benchmarks, GAR-Lite-9B reaches 81.4%, close to its Qwen3.5-9B backbone at 81.7%, while improving by 12.4% to 21.7% on four region benchmarks to closely match its GAR-v2-9B teacher. Together, GAR-v2 and GAR-Lite offer a practical path to region-level understanding that is both accurate and general. Code, models, and demo are available at https://msalab-pku.github.io/projects/Grasp-Any-Region-v2/index.html.",
+    "published_date": "2026-12-02",
+    "authors": [
+      "Yuhao Wang",
+      "Haobo Yuan",
+      "Haochen Wang",
+      "Yueyi Sun",
+      "Yunhai Tong",
+      "Lu Qi",
+      "Zhaoxiang Zhang",
+      "Ming-Hsuan Yang",
+      "Jason Li"
+    ],
+    "first_author": "Yuhao Wang",
+    "primary_category": "cs.CV",
+    "pdf_url": "https://arxiv.org/pdf/2612.03255.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.03255",
+    "topic": "dexterous_grasp",
+    "interesting": false,
+    "has_summary": false,
+    "has_podcast": false
+  },
+  "2612.01407": {
+    "arxiv_id": "2612.01407",
+    "title": "DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification",
+    "abstract": "Human videos are an abundant source of dexterous manipulation data, but converting them into robot demonstrations requires faithfully reproducing the observed interaction. A replay of a reconstructed hand-object interaction can succeed in simulation without reproducing the original object motion. To address this gap, we present DexFaith, a real-to-sim framework that transforms monocular RGB videos into faithful dexterous robot replays. Our key insight is that image geometry should establish the metric scene, while simulated execution should resolve grasp uncertainty. This follows from our finding that errors in relative hand-object pose affect executable and faithful replay together, whereas errors in metric scale can preserve executability while causing faithfulness to collapse. DexFaith first anchors the scene in metric space using a corrected focal estimate and the silhouette of an object mesh. It then executes a small set of candidate grasps with a dexterous robot hand and selects among them using simulation feedback. The method requires only a few simulated replays per video and no policy training or ground-truth trajectories at inference. We further introduce an evaluation protocol that measures executable and faithful replay separately. Experiments on 224 DexYCB confirmation clips show that DexFaith doubles faithful success over a learned scene prior that receives the same grasp candidates, and matches an iterative simulation optimizer with a quarter of its replays.",
+    "published_date": "2026-12-01",
+    "authors": [
+      "Ruitong Tian",
+      "Xianyao Li",
+      "David Safin",
+      "Fang Xu",
+      "Jing Du"
+    ],
+    "first_author": "Ruitong Tian",
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.01407.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.01407",
+    "topic": "dexterous_grasp",
+    "interesting": false,
+    "has_summary": false,
+    "has_podcast": false
+  },
+  "2612.01057": {
+    "arxiv_id": "2612.01057",
+    "title": "3D Manipulation Sketches Make Robot Data Generation Controllable",
+    "abstract": "Robot learning relies on demonstrations that are costly to collect through teleoperation and difficult to synthesize for dexterous manipulation. Generated human videos offer an alternative, but controlling interactions and recovering executable robot actions remain challenging. We introduce Sketch, a robot demonstration synthesis framework built around lightweight, editable 3D manipulation sketches. Each sketch combines coarse object proxies made of a few planar faces with a moving sphere representing intended hand motion. Its rendering guides video generation, while the retained object geometry and trajectories provide metric references for action recovery. Temporal alignment and contact refinement connect video-derived hand motion to these prescribed object trajectories and surfaces. Robot grasp and motion synthesis, followed by compositing, produce synchronized visual observations, states, and action targets for policy learning. Across 384 requests per method, Sketch achieves 70.31% motion-control accuracy, compared with 9.11% under text-only conditioning. On a 72-case simulation benchmark, trajectory replay success reaches 40.3%, compared with 18.1% for the strongest evaluated baseline. On five physical-robot tasks, expanding synthetic demonstrations from 216 to 648 with broader layout coverage raises $π_{0.5}$ policy success from 23% to 41% under the same training update budget.",
+    "published_date": "2026-12-01",
+    "authors": [
+      "Yangtao Chen",
+      "Chuan Mao",
+      "Zijun Pan",
+      "Hongyu Duan",
+      "Ziheng Xi",
+      "Sipeng Zheng",
+      "Haiweng Xu",
+      "Chaoyi Xu",
+      "Yanwei Fu",
+      "Yong-Lu Li",
+      "Zongqing Lu"
+    ],
+    "first_author": "Yangtao Chen",
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.01057.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.01057",
+    "topic": "dexterous_grasp",
+    "interesting": false,
+    "has_summary": false,
+    "has_podcast": false
+  },
+  "2612.00827": {
+    "arxiv_id": "2612.00827",
+    "title": "M-TaSA: Two-Phased Deep Predictive Learning of Multi-Fingertip Tactile Sensory Attenuation for In-Hand Grasp and Manipulation",
+    "abstract": "Humans coordinate multiple fingers during manip- ulation while distinguishing self-generated touch from object contact. Robots often avoid self-contact, limiting dexterity. Inspired by sensory attenuation, we propose M-TaSA, which separates self-touch learning from task learning to support multi-finger grasping and manipulation: the robot first learns to predict self-touch, the tactile signals produced when its own fingers contact each other, and this prediction is then supplied to the manipulation policy. Phase I learns this self-touch prediction across all fingertips from proprioception and recent tactile history, studying contrastive contact representations, model architecture, input selection, and temporal alignment. Phase II freezes this learned body reference and supplies its predictions alongside raw tactile observations to a recurrent motion learner. We evaluate the approach on a four-fingered, 16-DOF Allegro Hand equipped with XELA uSkin fingertip sensors. Demonstrations cover rugby rotation, sheet extraction, bolt-head turning, and small-bolt turning, with evaluation across 13 objects, including eight unseen during training. Over ten trials per object and policy, self-touch conditioning increases overall success from 46% to 70% and unseen-object success from 41% to 64%. Motion diagnostics reveal task-dependent changes in finger support, release, and coordination rather than uniformly stronger contact or smoother motion. Contrastive training comparisons provide additional evidence about the learned self-touch reference. These results extend tactile sensory attenuation beyond two-finger precision manipulation and demonstrate its usefulness for dexterous multi- finger grasping and manipulation across objects and tasks.",
+    "published_date": "2026-12-01",
+    "authors": [
+      "Pranav Ponnivalavan",
+      "Satoshi Funabashi",
+      "Alexander Schmitz",
+      "Tetsuya Ogata",
+      "Shigeki Sugano"
+    ],
+    "first_author": "Pranav Ponnivalavan",
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.00827.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.00827",
+    "topic": "dexterous_grasp",
+    "interesting": false,
+    "has_summary": false,
+    "has_podcast": false
   }
 }
