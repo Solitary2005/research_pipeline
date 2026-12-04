@@ -87,68 +87,6 @@
     "has_summary": true,
     "has_podcast": true
   },
-  "2611.36535": {
-    "arxiv_id": "2611.36535",
-    "title": "Peeled Depth as a Unified Action Interface for Dexterous World Models",
-    "abstract": "Emerging dexterous world models predict how a scene evolves under hand-object interaction, but are driven by hand trajectories alone. Hand trajectories offer fine-grained control, but the natural command is often what should happen to the object. We present HOIWorld, a flexible dexterous world model that can be driven by bimanual hand trajectories, 6-DoF object trajectories, or both, and imagines whatever the action leaves unspecified. Our key idea is a geometric action compiler that renders scene, camera, and action into a hybrid control video, in which the controlled hands or objects appear as peeled depth that retains surfaces hidden by occlusion, such as self-occluded fingers and grasped objects, and drives our action-biased attention. Trained only on HOT3D, HOIWorld outperforms specialized baselines in both modes on HOT3D and, zero-shot, on EgoDex and OakInk2. Under hand control, it achieves the lowest hand pose error and reduces camera rotation error by 67% over the strongest dexterous world model; under object control, it reduces object pose error by 89% over the strongest object-conditioned generator, while enabling 4D sim-to-real generation and robot retargeting.",
-    "published_date": "2026-11-26",
-    "authors": [
-      "Alara Dirik",
-      "Rolandos Alexandros Potamias",
-      "Stefanos Zafeiriou"
-    ],
-    "first_author": "Alara Dirik",
-    "primary_category": "cs.CV",
-    "pdf_url": "https://arxiv.org/pdf/2611.36535.pdf",
-    "abs_url": "https://arxiv.org/abs/2611.36535",
-    "topic": "dexterous_grasp",
-    "interesting": false,
-    "has_summary": false,
-    "has_podcast": false
-  },
-  "2611.36195": {
-    "arxiv_id": "2611.36195",
-    "title": "DexGO: Dexterous Grasp Transition with Object Relocation",
-    "abstract": "Different tasks require an object to be held in different ways. Humans therefore often adjust their grasp while moving an object into place. Motivated by this, we study grasp transition with object relocation: given a target grasp and a desired object world pose, the hand must transition from its initial grasp to the target grasp while relocating the object to the specified pose. This problem is challenging because the goals specify only the final state without intermediate guidance, and their complexity varies widely, from minor in-hand adjustments to grasp type changes coupled with long-distance relocations. In this work, we present DexGO, a reinforcement learning framework that trains a single policy through progressive task composition. Specifically, we introduce a prerequisite graph that organizes four basic capabilities and their increasingly complex combinations, allowing simpler tasks to provide intermediate guidance for learning more complex ones. We further introduce a task-wise annealed kernel reward and a nonlinear encoding of spatial observations to facilitate precise reaching across a wide range of goal distances. Experiments demonstrate that a single policy can achieve diverse target grasps and object world poses across a wide range of task complexities, producing precise and controllable motions. Project page: https://egoista0326.github.io/dexgo/",
-    "published_date": "2026-11-26",
-    "authors": [
-      "Jiaxin Li",
-      "Hui Zhang",
-      "Mark Zander",
-      "Mirko Meboldt"
-    ],
-    "first_author": "Jiaxin Li",
-    "primary_category": "cs.RO",
-    "pdf_url": "https://arxiv.org/pdf/2611.36195.pdf",
-    "abs_url": "https://arxiv.org/abs/2611.36195",
-    "topic": "dexterous_grasp",
-    "interesting": false,
-    "has_summary": false,
-    "has_podcast": false
-  },
-  "2611.35840": {
-    "arxiv_id": "2611.35840",
-    "title": "Anchoring Attention in Clutter: Mask-Guided Latent Distillation for Vision-Language-Action Towards Dexterous Grasping",
-    "abstract": "Dexterous grasping in densely packed same-category clutter remains challenging for Vision-Language-Action (VLA) policies, in part because text-prompted VLAs provide little guidance for selecting among visually identical instances. Although external object masks are commonly provided as visual prompts, making the mask visible does not ensure that the policy maintains focused attention on the masked object -- a failure mode especially consequential for dexterous-hand grasping, where small object-grounding errors directly affect contact and closure. We introduce FOCUS, a novel method for Foreground-aware, Object-anchored Continuous grasping that Uses Self-distillation to turn the mask from a passive visual prompt into a training-time alignment signal internalized by the action pathway. During training, FOCUS injects a mask-derived additive bias into the action expert's cross-attention and distills the resulting object-anchored representation into a bias-free pathway, encouraging control to be related to the mask-specified object region rather than object-specific appearance or illumination. To support sequential grasping across multiple objects, a lightweight progress query token co-attends with state and action tokens to trigger subtask termination and provide phase-aware context. In real-robot experiments at two levels of inter-instance distinguishability, FOCUS achieves 67.5% average grasp success, surpassing all four VLA baselines by at least 26.9 percentage points, with the largest margin (+34.6 points) on the most challenging setting. Additional experiments confirm FOCUS's robustness to unseen object categories (58.4%) and unseen lighting conditions (60.1%), where all four baselines fall below 31%.",
-    "published_date": "2026-11-26",
-    "authors": [
-      "Xuanyu Zhang",
-      "He Li",
-      "Xinxiang Lou",
-      "Lu Chen",
-      "Yuxiang Cui",
-      "Zhongxiang Zhou",
-      "Rong Xiong"
-    ],
-    "first_author": "Xuanyu Zhang",
-    "primary_category": "cs.RO",
-    "pdf_url": "https://arxiv.org/pdf/2611.35840.pdf",
-    "abs_url": "https://arxiv.org/abs/2611.35840",
-    "topic": "dexterous_grasp",
-    "interesting": false,
-    "has_summary": false,
-    "has_podcast": false
-  },
   "2612.03255": {
     "arxiv_id": "2612.03255",
     "title": "Grasp Any Region v2: Generalist Multimodal Region Experts at Scale",
