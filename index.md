@@ -5,46 +5,26 @@ title: "Dexterous Grasp Daily"
 
 # Dexterous Grasp — Daily Paper Digest
 
-**2026-12-03** — 4 new papers from arXiv. [📌 View favorites]({{ site.baseurl }}/favorites/) for archived papers.
+**2026-12-04** — 2 new papers from arXiv. [📌 View favorites]({{ site.baseurl }}/favorites/) for archived papers.
 
 
-## [Grasp Any Region v2: Generalist Multimodal Region Experts at Scale]({{ site.baseurl }}/papers/2612.03255/)
+## [SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning]({{ site.baseurl }}/papers/2612.06090/)
 
-**2026-12-02** · Yuhao Wang et al. 
+**2026-12-03** · Haoxiang Ma et al. 
 
-Multimodal large language models (MLLMs) describe whole images well but remain unreliable about specific regions, especially in cluttered scenes or across interacting objects. Our conference work, Grasp Any Region (GAR), enables region-level captioning and reasoning via RoI-aligned feature replay. H...
+How training data are organized shapes what a model learns. We introduce SageVLA-A2, an embodied foundation model centered on unified any-to-any autoregressive reasoning. Within one autoregressive vision-language backbone, \ours models long visual history, multimodal embodied reasoning, and discrete...
 
-[Read more →]({{ site.baseurl }}/papers/2612.03255/)
-
----
-
-## [M-TaSA: Two-Phased Deep Predictive Learning of Multi-Fingertip Tactile Sensory Attenuation for In-Hand Grasp and Manipulation]({{ site.baseurl }}/papers/2612.00827/)
-
-**2026-12-01** · Pranav Ponnivalavan et al. 
-
-Humans coordinate multiple fingers during manip- ulation while distinguishing self-generated touch from object contact. Robots often avoid self-contact, limiting dexterity. Inspired by sensory attenuation, we propose M-TaSA, which separates self-touch learning from task learning to support multi-fin...
-
-[Read more →]({{ site.baseurl }}/papers/2612.00827/)
+[Read more →]({{ site.baseurl }}/papers/2612.06090/)
 
 ---
 
-## [3D Manipulation Sketches Make Robot Data Generation Controllable]({{ site.baseurl }}/papers/2612.01057/)
+## [DexNDF: Object-Aware Geometric Dexterous Hand Priors]({{ site.baseurl }}/papers/2612.06306/)
 
-**2026-12-01** · Yangtao Chen et al. 
+**2026-12-03** · Zuhao Liu et al. 
 
-Robot learning relies on demonstrations that are costly to collect through teleoperation and difficult to synthesize for dexterous manipulation. Generated human videos offer an alternative, but controlling interactions and recovering executable robot actions remain challenging. We introduce Sketch, ...
+Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through...
 
-[Read more →]({{ site.baseurl }}/papers/2612.01057/)
-
----
-
-## [DexFaith: Faithful Dexterous Replay from Monocular Videos via Metric Anchoring and Replay Verification]({{ site.baseurl }}/papers/2612.01407/)
-
-**2026-12-01** · Ruitong Tian et al. 
-
-Human videos are an abundant source of dexterous manipulation data, but converting them into robot demonstrations requires faithfully reproducing the observed interaction. A replay of a reconstructed hand-object interaction can succeed in simulation without reproducing the original object motion. To...
-
-[Read more →]({{ site.baseurl }}/papers/2612.01407/)
+[Read more →]({{ site.baseurl }}/papers/2612.06306/)
 
 ---
 
