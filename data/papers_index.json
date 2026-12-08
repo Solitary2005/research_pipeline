@@ -238,5 +238,127 @@
     "interesting": false,
     "has_summary": false,
     "has_podcast": false
+  },
+  "2612.10730": {
+    "arxiv_id": "2612.10730",
+    "title": "Nonlinear contact force regulation in coupled Euler--Lagrange systems: Application to robotic grasping",
+    "abstract": "This research proposes a control method to address force control during the grasping of an object with an underactuated gripper that incorporates stiffness in its passive joints, typically realized through flexure joints. The grasp phase is initiated once the fingers get in contact with the object, which imposes geometric constraints on the system. The number of constraints, degrees of freedom, and control inputs should satisfy the actuation criterion. A Lyapunov-based control design is employed to transfer the system from the initial state to a target desired equilibrium point in which the contact forces converge to the desired force, and stability is proved to guarantee a smooth, stable transition. The method is illustrated with a gripper consisting of a thumb paired with an underactuated index finger that attempts to pinch grasp a circular object. Numerical results demonstrate the effectiveness of the proposed controller in achieving contact force regulation.",
+    "published_date": "2026-12-07",
+    "authors": [
+      "Mohaddese Hazini",
+      "Janset Dasdemir",
+      "Wouter B. J. Hakvoor"
+    ],
+    "first_author": "Mohaddese Hazini",
+    "primary_category": "eess.SY",
+    "pdf_url": "https://arxiv.org/pdf/2612.10730.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.10730",
+    "topic": "dexterous_grasp",
+    "interesting": false,
+    "has_summary": false,
+    "has_podcast": false
+  },
+  "2612.10615": {
+    "arxiv_id": "2612.10615",
+    "title": "Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation",
+    "abstract": "Dexterous manipulation requires tactile feedback to perceive and regulate physical contact. However, tactile sim-to-real reinforcement learning (RL) faces a clear trade-off: binary contact signals transfer easily yet discard directional force capability and slip boundaries, whereas high-fidelity force simulations preserve richer physics yet are costly to compute and sensitive to modeling and calibration errors. To bridge this gap, we introduce a physics-based tactile representation that shifts tactile modeling from exact instantaneous contact forces to object-centric task-relevant wrench feasibility. Specifically, we construct Coulomb friction cones from contact geometry and friction parameters, and map them into an object-centric 6D Grasp Wrench Space (GWS) under normalized force budgets to characterize the feasible wrench set of the current contact configuration. We quantify the maximum feasible wrench magnitude along the task direction via linear programming to guide policy learning. By exploiting the scale invariance of frictional constraints, this representation reduces reliance on precise force calibration and is hypothesized to improve sim-to-real robustness. In strictly paired preliminary evaluations at a matched early budget, policies learned with this representation outperform the SimToolReal baseline across all metrics, boosting full 10-waypoint completion by 71.4% relatively (+10.42 pp) and reducing object drops by 8.33 pp.",
+    "published_date": "2026-12-07",
+    "authors": [
+      "Yihang Li",
+      "Tianyu Sun",
+      "Zhicheng Song",
+      "Sicheng Xuan",
+      "Shuo Jiang",
+      "Bin He"
+    ],
+    "first_author": "Yihang Li",
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.10615.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.10615",
+    "topic": "dexterous_grasp",
+    "interesting": false,
+    "has_summary": false,
+    "has_podcast": false
+  },
+  "2612.10550": {
+    "arxiv_id": "2612.10550",
+    "title": "Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove",
+    "abstract": "Human-in-the-loop DAgger improves a robot policy by training on human corrections of its failures. Correcting a dexterous hand requires feedback of the policy's intended action and of the hand's contact with the object. A takeover replaces the policy's command with the human's and conveys nothing about the policy's intention. The command can then jump and disturb a grasped object, and the human can introduce large motion strategy changes. We present Dex-DAgger, a remote compliant DAgger system for long-horizon, contact-rich dexterous hand tasks such as tool use and in-hand rotation. Dex-DAgger leverages compliance control to render policy-intention and environment-contact feedback through an active glove. The human can thus correct the hand while the policy keeps running, and return toward it before hand-back. The 16-degree-of-freedom glove is kinematically matched to joints of the target robot hand and synchronized to the running policy. With one round of 20 corrective episodes per task, Dex-DAgger raises the average end-to-end success of a post-trained GR00T 2 world-action model on six real-robot tasks from 0.29 to 0.69. The same number of additional demonstrations reaches 0.30, and takeover DAgger on the same synchronized glove reaches 0.48. These results show that remote compliant correction and kinematically matched hardware together enable learning for highly dexterous manipulation. Videos are available at: https://research.nvidia.com/labs/gear/dex-dagger/",
+    "published_date": "2026-12-07",
+    "authors": [
+      "Alvin Zhu",
+      "Mengda Xu",
+      "Yifan Hou",
+      "Shenli Yuan",
+      "Ken Goldberg",
+      "Pieter Abbeel",
+      "Linxi \"Jim\" Fan",
+      "Yuke Zhu"
+    ],
+    "first_author": "Alvin Zhu",
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.10550.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.10550",
+    "topic": "dexterous_grasp",
+    "interesting": false,
+    "has_summary": false,
+    "has_podcast": false
+  },
+  "2612.10228": {
+    "arxiv_id": "2612.10228",
+    "title": "Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation",
+    "abstract": "Prevailing Vision-Language-Action (VLA) paradigms assume dexterous manipulation requires thousands of in-domain robot teleoperation trajectories or policy fine-tuning. Meanwhile, generalist 3D video game foundation agents -- pretrained purely on thousands of hours of commercial PC gameplay via keyboard-and-mouse controls -- already master closed-loop 3D spatial alignment, multi-slice action chunking, and adaptive System-1/System-2 reasoning. We ask: Is a pretrained AAA video game agent already a strong zero-shot robotic manipulation agent? While naive zero-shot deployment fails (0%) due to depth illusions, empty end-stop ambiguity, mouse-flick self-collisions, and autoregressive key stickiness, we discover that inverting the adaptation direction -- aligning robotic perception, cognition, and actuation into the observation-action manifold of a 3D PC game -- unlocks real-time, contact-rich manipulation across diverse embodiments with zero robot demonstrations and zero policy weight updates. We present Game2Bot, a unified four-stage Gamified Embodiment Pipeline uniting: (1) a Zero-Privileged Visual Quest Compiler lifting open-vocabulary symbolic graphs into a task-agnostic 3-primitive quest queue (move, grasp, release) via metric 3D OBBs and 3D-XY-filtered surface/wrist calibration; (2) See-Through Dual-RGB-D 3A Chase-Cam Synthesis & Button-Prompt AR-HUDs; (3) a Fast/Slow Asynchronous Cognitive & Native MTP Engine (0 ms motor stall, 136-205 ms reflex); and (4) Load-Aware Smooth Cross-Embodiment Actuation. Across 10-DoF Robot1 and 1,147 closed-loop episodes spanning LIBERO-Spatial, LIBERO-Object, and LIBERO-Goal, frozen Lumine 2 (9B) clears 4-stage shelf restocking zero-shot and reaches 90.0%, 70.0%, and 50.0% success with zero training and zero simulator privileged state -- outperforming privileged static oracles (68.0% / 65.0%) at 5 Hz real-time rates.",
+    "published_date": "2026-12-07",
+    "authors": [
+      "Zhiyuan Xu",
+      "Yaosheng Liu"
+    ],
+    "first_author": "Zhiyuan Xu",
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.10228.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.10228",
+    "topic": "dexterous_grasp",
+    "interesting": false,
+    "has_summary": false,
+    "has_podcast": false
+  },
+  "2612.10136": {
+    "arxiv_id": "2612.10136",
+    "title": "DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove",
+    "abstract": "Acquiring high-quality demonstration data for dexterous robotic hand manipulation remains challenging because conventional methods either lose critical force information during collection or require complex, error-prone retargeting processes. In this paper, we propose DexFIT (Dexterous Force-Informed Transfer), a system designed to transfer human contact forces to a robotic hand in real-time through a kinematically isomorphic wearable glove equipped with integrated fingertip tactile sensors. The glove's 16-degree-of-freedom (DoF) joint structure is mechanically identical to the target robot hand, thereby eliminating the need for retargeting entirely. During data collection, a Force Generation (FG) module converts tactile readings from the operator's fingertips into supplementary joint angle commands, enabling the robot hand to generate contact forces proportional to the human's applied pressure. For autonomous deployment, an Adaptive Force Control (AFC) module monitors task progress and dynamically adjusts the grasp force of contacting fingers, detected via the robot's onboard tactile sensors. We trained a vision-free Diffusion Policy on the collected proprioceptive data -- including joint positions, kinesthetic sensors, and tactile signals -- and evaluated the system on a light bulb-screwing task. Experimental results show that DexFIT achieves a 100% task completion rate in its optimal configuration, with a 36.8% reduction in task completion time and 16.7% reduction in energy consumption compared to position-only isomorphic control with AFC. In contrast, teleoperation without physical contact and position-only isomorphic control without AFC both failed to complete the task reliably. Our project page is at https://jaylee00.github.io/Dex-FIT/",
+    "published_date": "2026-12-07",
+    "authors": [
+      "Jaesung Lee",
+      "Sungwoo Park",
+      "Donghyun Hwang"
+    ],
+    "first_author": "Jaesung Lee",
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.10136.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.10136",
+    "topic": "dexterous_grasp",
+    "interesting": false,
+    "has_summary": false,
+    "has_podcast": false
+  },
+  "2612.09664": {
+    "arxiv_id": "2612.09664",
+    "title": "SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control",
+    "abstract": "Generating humanoid loco-manipulation traditionally requires high-dimensional control, demonstrations, video priors, or contact-breaking shortcuts like arm inverse kinematics (IK) and sticky grasps. Yet most tasks depend little on internal joint posture and succeed whenever six semantic keypoints (two hands, pelvis, torso orientation, and two feet) follow feasible 3D curves with articulated five-finger contact. Exploiting this structure, we present SparseToBody, an agentic sparse whole-body control (WBC) harness in MuJoCo 4.0 that delegates bipedal balance to frozen 50 Hz sparse WBCs post-trained for stable end-effector editing, eliminating arm and leg IK. Given a 3D scene, a frontier multimodal agent plans embodiment-agnostic keypoint curves ($\\mathbf{p}(t)\\in\\mathbb{R}^3$, $\\mathbf{R}(t)\\in\\mathrm{SO}(3)$) and five-finger synergies in a concise domain-specific language (DSL), which a deterministic compiler adapts across four heterogeneous humanoids into $C^2$ Lie-group trajectories via forward-kinematics (FK) and posture resolution. Under fixed Coulomb friction without sticky welds, agent-synthesized physics rules verify contact and balance and trigger two-level iterative repair upon violations. Across 22 showcase tasks spanning six capability tiers, SparseToBody scales modularly from single-robot mobile and dexterous manipulation (52/52 across four humanoids) to dual-humanoid exchange and concurrent multi-robot teams validated up to 12 humanoids without falls. By decoupling high-level spatial reasoning from embodiment-specific balance, this paradigm scales naturally across new morphologies, arbitrary fleet sizes, and stronger future foundation models.",
+    "published_date": "2026-12-06",
+    "authors": [
+      "Chongyang Xu",
+      "Zipeng Ye",
+      "Yuchen Xie",
+      "Ziliang Feng"
+    ],
+    "first_author": "Chongyang Xu",
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.09664.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.09664",
+    "topic": "dexterous_grasp",
+    "interesting": false,
+    "has_summary": false,
+    "has_podcast": false
   }
 }
