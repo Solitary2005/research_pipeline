@@ -5,66 +5,56 @@ title: "Dexterous Grasp Daily"
 
 # Dexterous Grasp — Daily Paper Digest
 
-**2026-12-08** — 6 new papers from arXiv. [📌 View favorites]({{ site.baseurl }}/favorites/) for archived papers.
+**2026-12-10** — 5 new papers from arXiv. [📌 View favorites]({{ site.baseurl }}/favorites/) for archived papers.
 
 
-## [Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation]({{ site.baseurl }}/papers/2612.10615/)
+## [TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands]({{ site.baseurl }}/papers/2612.14276/)
 
-**2026-12-07** · Yihang Li et al. 
+**2026-12-09** · Jingliang Li et al. 
 
-Dexterous manipulation requires tactile feedback to perceive and regulate physical contact. However, tactile sim-to-real reinforcement learning (RL) faces a clear trade-off: binary contact signals transfer easily yet discard directional force capability and slip boundaries, whereas high-fidelity for...
+Dexterous hands could let robots handle everyday objects as humans do. Toward this goal, flow-matching policies are increasingly used to imitate dexterous skills from diverse demonstrations. However, when the load, friction, or fragility of an object changes beyond the demonstrations, even policies ...
 
-[Read more →]({{ site.baseurl }}/papers/2612.10615/)
-
----
-
-## [DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove]({{ site.baseurl }}/papers/2612.10136/)
-
-**2026-12-07** · Jaesung Lee et al. 
-
-Acquiring high-quality demonstration data for dexterous robotic hand manipulation remains challenging because conventional methods either lose critical force information during collection or require complex, error-prone retargeting processes. In this paper, we propose DexFIT (Dexterous Force-Informe...
-
-[Read more →]({{ site.baseurl }}/papers/2612.10136/)
+[Read more →]({{ site.baseurl }}/papers/2612.14276/)
 
 ---
 
-## [Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove]({{ site.baseurl }}/papers/2612.10550/)
+## [WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos]({{ site.baseurl }}/papers/2612.13359/)
 
-**2026-12-07** · Alvin Zhu et al. 
+**2026-12-08** · Hok Wai Tsui et al. 
 
-Human-in-the-loop DAgger improves a robot policy by training on human corrections of its failures. Correcting a dexterous hand requires feedback of the policy's intended action and of the hand's contact with the object. A takeover replaces the policy's command with the human's and conveys nothing ab...
+Monocular human videos capture diverse whole-body dexterous manipulation behaviors, yet recovering finger articulation and hand-object geometry remains challenging due to occlusion and depth ambiguity, while embodiment differences further complicate interaction retargeting. We present WholeDex, a fr...
 
-[Read more →]({{ site.baseurl }}/papers/2612.10550/)
-
----
-
-## [Nonlinear contact force regulation in coupled Euler--Lagrange systems: Application to robotic grasping]({{ site.baseurl }}/papers/2612.10730/)
-
-**2026-12-07** · Mohaddese Hazini et al. 
-
-This research proposes a control method to address force control during the grasping of an object with an underactuated gripper that incorporates stiffness in its passive joints, typically realized through flexure joints. The grasp phase is initiated once the fingers get in contact with the object, ...
-
-[Read more →]({{ site.baseurl }}/papers/2612.10730/)
+[Read more →]({{ site.baseurl }}/papers/2612.13359/)
 
 ---
 
-## [Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation]({{ site.baseurl }}/papers/2612.10228/)
+## [ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation]({{ site.baseurl }}/papers/2612.12760/)
 
-**2026-12-07** · Zhiyuan Xu et al. 
+**2026-12-08** · Max Yang et al. 
 
-Prevailing Vision-Language-Action (VLA) paradigms assume dexterous manipulation requires thousands of in-domain robot teleoperation trajectories or policy fine-tuning. Meanwhile, generalist 3D video game foundation agents -- pretrained purely on thousands of hours of commercial PC gameplay via keybo...
+In-hand object reorientation is a fundamental yet challenging capability for dexterous robot manipulation. Both vision and tactile sensing can provide complementary information necessary for robust control under uncertainty that generalizes across diverse objects and sensing conditions. In this work...
 
-[Read more →]({{ site.baseurl }}/papers/2612.10228/)
+[Read more →]({{ site.baseurl }}/papers/2612.12760/)
 
 ---
 
-## [SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control]({{ site.baseurl }}/papers/2612.09664/)
+## [Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs]({{ site.baseurl }}/papers/2612.12606/)
 
-**2026-12-06** · Chongyang Xu et al. 
+**2026-12-08** · Bihui Yin et al. 
 
-Generating humanoid loco-manipulation traditionally requires high-dimensional control, demonstrations, video priors, or contact-breaking shortcuts like arm inverse kinematics (IK) and sticky grasps. Yet most tasks depend little on internal joint posture and succeed whenever six semantic keypoints (t...
+Fine-grained dexterous manipulation with Vision-Language-Action (VLA) policies requires precise near-field perception, but wrist RGB is scale-ambiguous and suffers end-effector occlusion. We hypothesize that wrist-mounted direct Time-of-Flight (dToF) sensing can bridge this near-field geometric gap ...
 
-[Read more →]({{ site.baseurl }}/papers/2612.09664/)
+[Read more →]({{ site.baseurl }}/papers/2612.12606/)
+
+---
+
+## [Visuo-Functional Semantic Anchors for Cross-Category Grasp Region Transfer between Construction Hand Tools]({{ site.baseurl }}/papers/2612.12425/)
+
+**2026-12-08** · Yifan Wang et al. 
+
+Being able to use construction tools is critical for dexterous robotic assistance. Recognising the correct part to grasp is the first step. To avoid manually annotating the grasp region of every tool, this study establishes correspondences between objects that differ in geometry and appearance but s...
+
+[Read more →]({{ site.baseurl }}/papers/2612.12425/)
 
 ---
 
