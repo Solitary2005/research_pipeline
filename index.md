@@ -5,26 +5,16 @@ title: "Dexterous Grasp Daily"
 
 # Dexterous Grasp — Daily Paper Digest
 
-**2026-12-17** — 2 new papers from arXiv. [📌 View favorites]({{ site.baseurl }}/favorites/) for archived papers.
+**2026-12-18** — 1 new paper from arXiv. [📌 View favorites]({{ site.baseurl }}/favorites/) for archived papers.
 
 
-## [Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++]({{ site.baseurl }}/papers/2612.25782/)
+## [GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?]({{ site.baseurl }}/papers/2612.28344/)
 
-**2026-12-16** · Yixuan Zhou et al. 
+**2026-12-17** · Wenhui Huang et al. 
 
-How reliably can robots retrieve objects from cluttered shelves, drawers, and deep bins without collisions? We audit six manipulation paradigms on 52 FetchBench tasks in 74 runs, including 64 open-source runs on NVIDIA GeForce RTX 4090 GPUs and 10 local runs (five pairs) with computer-use agents pow...
+Recent work has shown that robot-use agents (RUA) can develop policies for gripper-based manipulation through online exploration and recursive self-improvement (RSI). Yet it remains unclear how far RUA can reach in dexterous manipulation across embodiments. A central challenge is that coordinating m...
 
-[Read more →]({{ site.baseurl }}/papers/2612.25782/)
-
----
-
-## [DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation]({{ site.baseurl }}/papers/2612.25982/)
-
-**2026-12-16** · Xiangyu Chen et al. 
-
-Diverse hardware, sensing modalities, and learning algorithms offer complementary capabilities for dexterous manipulation, but fragmented implementations hinder their systematic investigation and integration. We present DextraVerse, a unified and versatile research platform that addresses this fragm...
-
-[Read more →]({{ site.baseurl }}/papers/2612.25982/)
+[Read more →]({{ site.baseurl }}/papers/2612.28344/)
 
 ---
 
