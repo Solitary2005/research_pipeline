@@ -87,37 +87,6 @@
     "has_summary": true,
     "has_podcast": true
   },
-  "2612.22294": {
-    "arxiv_id": "2612.22294",
-    "title": "CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation",
-    "abstract": "Morphological differences across human and robot hands break motion-centric transfer of dexterous demonstrations: copying joint angles misplaces contacts, while matching fingertips ignores the rest of the hand. Since hands act on objects only through surface contact, we introduce CoMaR (Contact Map Representation), a morphology-agnostic interface encoding timed 3D contact positions, normals, and forces (t, p, n, f) in the head-camera frame. To capture CoMaR with high fidelity, broad capability, and high efficiency simultaneously, we build a wearable system rigidly mounting 241 full-finger taxels per hand onto a 21-joint lateral exoskeleton on a single clock. On a unified benchmark across these three axes, it achieves 5.26 mm contact-point error (vs. 19.82 mm for egocentric video), 98.5% success over 75 tasks (vs. 99.6% bare-hand), and 4.4$\\times$ faster collection than teleoperation (4.6 vs. 20.5 h per 1,000 successes). We open-source $\\approx$100 h of CoMaR data (104 tasks, $\\approx$18,000 demonstrations), whose non-fingertip load (22%/35%) and grasp-side asymmetry inform future dexterous hand design.",
-    "published_date": "2026-12-14",
-    "authors": [
-      "Jia Zuo",
-      "Tianhao Long",
-      "Yuyang Cai",
-      "Shiqi Pan",
-      "Junyi Chen",
-      "Jitong Li",
-      "Bo Huang",
-      "Jiazheng Liao",
-      "Meiqiang Shi",
-      "Zhengpeng Zhai",
-      "Wenjun Chen",
-      "Wensheng Wang",
-      "Chuanyu Li",
-      "Shuyi Wu",
-      "Wenguang Wang"
-    ],
-    "first_author": "Jia Zuo",
-    "primary_category": "cs.RO",
-    "pdf_url": "https://arxiv.org/pdf/2612.22294.pdf",
-    "abs_url": "https://arxiv.org/abs/2612.22294",
-    "topic": "dexterous_grasp",
-    "interesting": false,
-    "has_summary": false,
-    "has_podcast": false
-  },
   "2612.23841": {
     "arxiv_id": "2612.23841",
     "title": "CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement",
