@@ -87,52 +87,6 @@
     "has_summary": true,
     "has_podcast": true
   },
-  "2612.23841": {
-    "arxiv_id": "2612.23841",
-    "title": "CR-Grasp: Dexterous Grasp Optimization via Differentiable Contact Refinement",
-    "abstract": "Recent dexterous grasp planners can predict diverse grasp poses from visual observations. However, perception errors or object motion can lead to a mismatch between planned grasps and actual hand-object contacts. Existing refinement methods use contact feedback during execution, but they regulate finger closure or contact forces without optimizing the grasp pose, require retraining for different hands and sensor layouts, or are limited to predefined contact features or two-finger grasps. To address these limitations, we propose CR-Grasp, a training-free dexterous grasp optimization framework that refines grasp poses using contact feedback during execution. By fixing the binary contact readings within each refinement iteration, CR-Grasp obtains a differentiable contact-based objective through forward kinematics and optimizes the wrist pose and finger joint angles toward force closure. A closed-loop grasping system then executes the optimized grasp and repeats the optimization with updated contacts. Real-robot experiments show that CR-Grasp improves the average success rate over open-loop execution by 34.7 to 39.3 percentage points across three grasp planners, compared with at most 9.3 for a force-regulation baseline with the same sensing. Without retuning, it raises the average success rate on a second dexterous hand from 55.7% to 90.0%, paving the way for reliable dexterous grasping with binary contact sensing.",
-    "published_date": "2026-12-15",
-    "authors": [
-      "Xiangyu Zhang",
-      "Zhiyuan Wu",
-      "Aiguo Song",
-      "Yongqiang Zhao",
-      "Xuyang Zhang",
-      "Emmanouil Spyrakos-Papastavridis",
-      "Jiankang Deng",
-      "Shan Luo"
-    ],
-    "first_author": "Xiangyu Zhang",
-    "primary_category": "cs.RO",
-    "pdf_url": "https://arxiv.org/pdf/2612.23841.pdf",
-    "abs_url": "https://arxiv.org/abs/2612.23841",
-    "topic": "dexterous_grasp",
-    "interesting": false,
-    "has_summary": false,
-    "has_podcast": false
-  },
-  "2612.23722": {
-    "arxiv_id": "2612.23722",
-    "title": "EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry",
-    "abstract": "Objects that are difficult to grasp directly often require sliding or pivoting against the environment before grasping. Learning such multi-stage behaviors is challenging, as changing contacts demand coordinated finger and wrist motions that are difficult to demonstrate or discover through reinforcement learning (RL) exploration. Object-pose trajectories provide compact task guidance but leave the required hand contacts unspecified. We present EnvDex, which learns dexterous manipulation with environmental contacts from a single object-pose trajectory and reconstructed scene geometry per task, without task-specific robot demonstrations as input. Our contact reset-state generator synthesizes grasp configurations and searches backward through preceding nonprehensile frames, combining mode-conditioned mechanical screening, inverse kinematics, and collision checks to construct temporally compatible reset states across Slide, Pivot, and Grasp modes. Using these reset states, Local Transition RL trains a shared goal-conditioned teacher on local object-motion transitions with adaptive resets and successful rollout-state propagation. Whole-Task RL then refines the policy for continuous whole-task execution. We distill successful teacher rollouts into point-cloud visuomotor policies for real-world deployment. Across five tasks, EnvDex achieves over 99% whole-task success with RL on two simulated robotic platforms and 35-70% success with distilled visuomotor policies on real-world UR5e-LEAP.",
-    "published_date": "2026-12-15",
-    "authors": [
-      "Yicheng Ma",
-      "Xidan Zhang",
-      "Hongze Ke",
-      "Muyang Shi",
-      "Yiyang Liu",
-      "Huixu Dong"
-    ],
-    "first_author": "Yicheng Ma",
-    "primary_category": "cs.RO",
-    "pdf_url": "https://arxiv.org/pdf/2612.23722.pdf",
-    "abs_url": "https://arxiv.org/abs/2612.23722",
-    "topic": "dexterous_grasp",
-    "interesting": false,
-    "has_summary": false,
-    "has_podcast": false
-  },
   "2612.25982": {
     "arxiv_id": "2612.25982",
     "title": "DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation",
