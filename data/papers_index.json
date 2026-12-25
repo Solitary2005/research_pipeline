@@ -316,5 +316,95 @@
     "interesting": false,
     "has_summary": false,
     "has_podcast": false
+  },
+  "2612.41434": {
+    "arxiv_id": "2612.41434",
+    "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+    "abstract": "Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coordinate multiple joints across the arms, hands and torso. We present ProDigi, an agentic policy for bimanual dexterous manipulation. In a one-time preparation phase, before it sees any task, ProDigi uses a robot model, camera calibration and basic motion-checking tools to write and test its own code for perception, motion planning and grasping. During a task, it plans each second of motion for all 57 joints of the Proception 1 robot from camera images and joint measurements, and then observes the result. To study such agents under controlled conditions, we introduce RoboLab-Dex, which places a simulated Proception 1 in the 120 tasks of the RoboLab-120 benchmark. ProDigi solves 110 of these tasks (91.7%), and 113 (94.2%) with scoring corrections, compared with 89.2% for the best published result on RoboLab-120, which uses the original single-arm robot with a parallel-jaw gripper. Ablation studies show that preparation and a movable waist contribute most to this result, and that a newer model helps more than additional reasoning. On the physical robot, ProDigi succeeds zero-shot in 12 of 15 trials across five tasks, including sorting waste and stacking bowls.",
+    "published_date": "2026-12-24",
+    "authors": [
+      "Sooyoung Kim",
+      "Nicolas Dickenmann",
+      "Sai Haneesh Allu",
+      "Daniel Wu",
+      "Jack Xu",
+      "Ankit Goyal"
+    ],
+    "first_author": "Sooyoung Kim",
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.41434.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.41434",
+    "topic": "dexterous_grasp",
+    "interesting": false,
+    "has_summary": false,
+    "has_podcast": false
+  },
+  "2612.41243": {
+    "arxiv_id": "2612.41243",
+    "title": "YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations",
+    "abstract": "YanLing turns language requests and human demonstrations into whole-body humanoid skills. It represents each interaction through contacts between the robot and moving surfaces. These contacts guide dexterous retargeting, let a single demonstration support multiple approaches and layouts, and provide targets for object-conditioned control. Across 47 object types in GRAB, YanLing completes 84.5% of guided tabletop replays (153 of 181). On 400 layout requests, contact-aware search and trajectory refinement produce 325 motor demonstrations that pass independent free-base replay, 6.5 times the yield of direct command transfer. In 204 paired trials with a pedal bin displaced by 4 cm, the controller opens the lid beyond one radian in 98.0% of trials with object feedback and 21.6% without it. On a physical Unitree G1, we demonstrate coordinated reaching, grasping and stepping in refrigerator opening, can retrieval and paper disposal.",
+    "published_date": "2026-12-24",
+    "authors": [
+      "Minghua Liu",
+      "Bingqing Zhao",
+      "Han Yu",
+      "Yuchen Huang",
+      "Yifan Wang",
+      "LingTak Chung",
+      "Jintao Xu",
+      "Xinzhou Wang"
+    ],
+    "first_author": "Minghua Liu",
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.41243.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.41243",
+    "topic": "dexterous_grasp",
+    "interesting": false,
+    "has_summary": false,
+    "has_podcast": false
+  },
+  "2612.41132": {
+    "arxiv_id": "2612.41132",
+    "title": "COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback",
+    "abstract": "Dexterous trajectories learned by reinforcement learning in simulation often fail on the real robot because of small contact and alignment errors. They are easy to see but hard to turn into corrections of a high-dimensional joint trajectory. We present COLD, which corrects such trajectories with a large language model and human feedback, without retraining the policy. In each iteration, the robot replays the current trajectory open loop, and the operator says in one or two sentences what went wrong. The model analyzes the recorded video, point clouds, and joint data, finds the cause, and outputs a checked change of the trajectory. We demonstrate COLD on a long-horizon, contact-rich assembly task with a 7-DoF arm and a 16-DoF hand: the robot grasps a table leg, aligns and inserts it, releases and repositions the hand, and screws the leg in. Success is difficult because a small error in one stage can make all later stages fail. Seven edits, with a total of 40 real runs, extended the trajectory from grasping and carrying to the full 52 s task. Within two of these edits, insertion improved from 0/5 to 3/3 runs. The robot first completed the whole task 2 h 24 min after the first trial, turning the leg by about 460 degrees and leaving it 3.6 degrees from vertical. These results demonstrate the broad potential of large language models for solving the sim-to-real problem of reinforcement learning in long-horizon dexterous manipulation.",
+    "published_date": "2026-12-24",
+    "authors": [
+      "Xing Liu",
+      "Jun Wan",
+      "Haochen Liu",
+      "Zhenyu Zou",
+      "Yunlong Dong"
+    ],
+    "first_author": "Xing Liu",
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.41132.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.41132",
+    "topic": "dexterous_grasp",
+    "interesting": false,
+    "has_summary": false,
+    "has_podcast": false
+  },
+  "2612.40788": {
+    "arxiv_id": "2612.40788",
+    "title": "DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos",
+    "abstract": "Learning dexterous manipulation from human videos is important for scaling robot skills. A common approach estimates the hand and object poses from a monocular video and learns the task with reinforcement learning (RL) in simulation. However, the estimated poses are inevitably noisy, and residual errors can remain even after reference refinement. We observe that the reference errors that affect task success change at contact: an error of the whole hand slows down learning before contact, and an error of the fingers can break the grasp after contact. Based on this observation, we present DexTrust, a residual RL framework that decides which part of the reference to trust, and when. A tactile contact gate detects contact from fingertip forces. Before contact, the reward follows the hand-object distance in simulation, and after contact, it follows the motion of the reference object. DexTrust further corrects the bias of the reference online and restarts episodes from pre-contact states that the policy has reached. On DexYCB and TACO, DexTrust outperforms existing methods on three dexterous hands, and on ACE-Data-0 it remains robust as the reference quality decreases. It trains each policy in about half an hour on a single GPU. Project page: https://haoxuanxu1024.github.io/DexTrust/",
+    "published_date": "2026-12-24",
+    "authors": [
+      "Haoxuan Xu",
+      "Yinghao Liu",
+      "Chengfeng Zhao",
+      "Haoran Xu",
+      "Yao Sun",
+      "Liang Pan",
+      "Yuan Liu"
+    ],
+    "first_author": "Haoxuan Xu",
+    "primary_category": "cs.RO",
+    "pdf_url": "https://arxiv.org/pdf/2612.40788.pdf",
+    "abs_url": "https://arxiv.org/abs/2612.40788",
+    "topic": "dexterous_grasp",
+    "interesting": false,
+    "has_summary": false,
+    "has_podcast": false
   }
 }
