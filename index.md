@@ -5,7 +5,7 @@ title: "Dexterous Grasp Daily"
 
 # Dexterous Grasp — Daily Paper Digest
 
-All 15 papers in the collection. [📌 View favorites]({{ site.baseurl }}/favorites/) for archived papers.
+All 14 papers in the collection. [📌 View favorites]({{ site.baseurl }}/favorites/) for archived papers.
 
 
 ## [Transformer Transformer: A Unified Model for Motion-Conditioned Robot Co-design]({{ site.baseurl }}/papers/manual-20260730-transformer-transformer-a-unified-model/)
@@ -115,16 +115,6 @@ Dexterous tool grasping is purpose-dependent, as the same tool requires differen
 Simulation promises to support the next-generation of robot learning, yet training perception-native policies remains challenging and resource-intensive. Here, we combine foveated ray tracing with active perception to achieve large efficiency gains: compared to a uniform resolution baseline, our app...
 
 [Read more →]({{ site.baseurl }}/papers/2612.35975/)
-
----
-
-## [Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation]({{ site.baseurl }}/papers/2612.32233/)
-
-**2026-12-19** · Mohsen Kaboli et al. 
-
-Robust robotic grasping and manipulation in unstructured environments require more than passive perception of object geometry. While vision provides global information about objects and their surroundings, physical properties such as friction, compliance, mass distribution and contact dynamics often...
-
-[Read more →]({{ site.baseurl }}/papers/2612.32233/)
 
 ---
 
