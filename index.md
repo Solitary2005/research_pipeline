@@ -5,16 +5,16 @@ title: "Dexterous Grasp Daily"
 
 # Dexterous Grasp — Daily Paper Digest
 
-**2026-12-29** — 1 new paper from arXiv. [📌 View favorites]({{ site.baseurl }}/favorites/) for archived papers.
+**2026-12-30** — 1 new paper from arXiv. [📌 View favorites]({{ site.baseurl }}/favorites/) for archived papers.
 
 
-## [DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling]({{ site.baseurl }}/papers/2612.43260/)
+## [Unlocking reliable dexterous manipulation from real-world online learning through a soft hand]({{ site.baseurl }}/papers/2612.47051/)
 
-**2026-12-27** · Yibiao Hu et al. 
+**2026-12-29** · Longyan Wu et al. 
 
-Visuomotor imitation policies learn complex manipulation skills from demonstrations, yet they must infer grasp stability from images and proprioception. When the fingers obscure the object, a policy may miss the onset of slip and continue to the next stage after losing its grasp. Changes in fingerti...
+Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world reinforcement learning. Inspired by the joint synergies and soft-tissue compliance of the hum...
 
-[Read more →]({{ site.baseurl }}/papers/2612.43260/)
+[Read more →]({{ site.baseurl }}/papers/2612.47051/)
 
 ---
 
