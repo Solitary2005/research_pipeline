@@ -5,106 +5,56 @@ title: "Dexterous Grasp Daily"
 
 # Dexterous Grasp — Daily Paper Digest
 
-All 10 papers in the collection. [📌 View favorites]({{ site.baseurl }}/favorites/) for archived papers.
+**2027-01-01** — 5 new papers from arXiv. [📌 View favorites]({{ site.baseurl }}/favorites/) for archived papers.
 
 
-## [Transformer Transformer: A Unified Model for Motion-Conditioned Robot Co-design]({{ site.baseurl }}/papers/manual-20260730-transformer-transformer-a-unified-model/)
+## [InsertHarness: Active Contact Sensing and Seating Verification for Peg-in-Hole Assembly with a Frozen Robot-Use Agent]({{ site.baseurl }}/papers/2612.49932/)
 
-**2027-07-28** · Huy Ha et al. <span class="badge">🎧 Podcast</span> <span class="badge">📌 Archived</span>
+**2026-12-31** · Yubo Wang et al. 
 
-An often overlooked factor of robot manipulation performance is the embodiment of the robot itself. Motivated by this problem, we study motionconditioned robot co-design, where the goal is to generate complete robot designs that track target end-effector trajectories (from human demonstrations) whi...
+A peg that stops advancing may be wedged against a wall or fully seated. We present InsertHarness, a tool interface that lets a frozen vision--language agent test which way to move and whether to stop. For recovery, the robot probes opposite directions about an estimated tip, preserving the load cha...
 
-[Read more →]({{ site.baseurl }}/papers/manual-20260730-transformer-transformer-a-unified-model/)
-
----
-
-## [Unlocking reliable dexterous manipulation from real-world online learning through a soft hand]({{ site.baseurl }}/papers/2612.47051/)
-
-**2026-12-29** · Longyan Wu et al. 
-
-Reliable dexterous manipulation remains challenging given mechanical complexity and the difficulty of learning to coordinate many degrees of freedom with limited demonstration coverage and costly real-world reinforcement learning. Inspired by the joint synergies and soft-tissue compliance of the hum...
-
-[Read more →]({{ site.baseurl }}/papers/2612.47051/)
+[Read more →]({{ site.baseurl }}/papers/2612.49932/)
 
 ---
 
-## [DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling]({{ site.baseurl }}/papers/2612.43260/)
+## [DUO: Doubling Dexterity with Double the DoFs]({{ site.baseurl }}/papers/2612.50302/)
 
-**2026-12-27** · Yibiao Hu et al. 
+**2026-12-31** · Hunter Tsai et al. 
 
-Visuomotor imitation policies learn complex manipulation skills from demonstrations, yet they must infer grasp stability from images and proprioception. When the fingers obscure the object, a policy may miss the onset of slip and continue to the next stage after losing its grasp. Changes in fingerti...
+The Universal Manipulation Interface (UMI) enabled scalable data collection using the same end effector for humans and robots. However, most UMI-style grippers only have one degree of freedom (DoF) to control grip width. This makes some dexterous tasks awkward or infeasible due to the lack of in-han...
 
-[Read more →]({{ site.baseurl }}/papers/2612.43260/)
-
----
-
-## [ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies]({{ site.baseurl }}/papers/2612.41434/)
-
-**2026-12-24** · Sooyoung Kim et al. 
-
-Recent work shows that agents based on large language models can act as robot policies that plan movements and adapt them through visual feedback. These results use robots with parallel grippers, and it remains unclear whether the approach extends to dexterous manipulation, where an agent must coord...
-
-[Read more →]({{ site.baseurl }}/papers/2612.41434/)
+[Read more →]({{ site.baseurl }}/papers/2612.50302/)
 
 ---
 
-## [YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations]({{ site.baseurl }}/papers/2612.41243/)
+## [DexGenTransfer: Cross-Embodiment Dexterous Grasp Generation with Training-Free Interaction Adaptation]({{ site.baseurl }}/papers/2612.49752/)
 
-**2026-12-24** · Minghua Liu et al. 
+**2026-12-31** · Junhao Wang et al. 
 
-YanLing turns language requests and human demonstrations into whole-body humanoid skills. It represents each interaction through contacts between the robot and moving surfaces. These contacts guide dexterous retargeting, let a single demonstration support multiple approaches and layouts, and provide...
+Cross-embodiment dexterous grasping requires accommodating morphological differences among different robotic hands. Existing methods are often tied to a specific hand or require hand-specific training, limiting their applications on new hands. We present a cross-embodiment grasp generation framework...
 
-[Read more →]({{ site.baseurl }}/papers/2612.41243/)
-
----
-
-## [COLD: Correcting Open-Loop Dexterous Trajectories from Reinforcement Learning with LLMs and Human Feedback]({{ site.baseurl }}/papers/2612.41132/)
-
-**2026-12-24** · Xing Liu et al. 
-
-Dexterous trajectories learned by reinforcement learning in simulation often fail on the real robot because of small contact and alignment errors. They are easy to see but hard to turn into corrections of a high-dimensional joint trajectory. We present COLD, which corrects such trajectories with a l...
-
-[Read more →]({{ site.baseurl }}/papers/2612.41132/)
+[Read more →]({{ site.baseurl }}/papers/2612.49752/)
 
 ---
 
-## [DexTrust: Learning Dexterous Manipulation from Noisy Hand-Object Estimates in Monocular Videos]({{ site.baseurl }}/papers/2612.40788/)
+## [DexTactile-Harness: Visuotactile In-Context Learning for Dexterous Manipulation]({{ site.baseurl }}/papers/2612.50100/)
 
-**2026-12-24** · Haoxuan Xu et al. 
+**2026-12-31** · Shuaijie Li et al. 
 
-Learning dexterous manipulation from human videos is important for scaling robot skills. A common approach estimates the hand and object poses from a monocular video and learns the task with reinforcement learning (RL) in simulation. However, the estimated poses are inevitably noisy, and residual er...
+Visual demonstrations show how a robot hand moves, but the fingers often obscure where they touch an object. Tactile feedback reveals changes in contact, yet their meaning depends on the task stage. A drop in fingertip force may signal a failing grasp during a lift or a deliberate release after plac...
 
-[Read more →]({{ site.baseurl }}/papers/2612.40788/)
-
----
-
-## [SynManDex: Synthesizing Human-like Dexterous Grasps from Synthetic Human Pre-Grasps]({{ site.baseurl }}/papers/2606.09798/)
-
-**2026-06-08** · Yanming Shao et al. <span class="badge">🎧 Podcast</span> <span class="badge">📌 Archived</span>
-
-Human hand-object interactions encode functional intent, but direct transfer to robotic hands often fails under morphology, contact, and reachability constraints. We present SynManDex, a synthetic pipeline that uses generated human pre-grasps as affordance-aware proposals and resolves the final cont...
-
-[Read more →]({{ site.baseurl }}/papers/2606.09798/)
+[Read more →]({{ site.baseurl }}/papers/2612.50100/)
 
 ---
 
-## [Exo-ViHa: A Cross-Platform Exoskeleton System with Visual and Haptic Feedback for Efficient Dexterous Skill Learning]({{ site.baseurl }}/papers/manual-2026-06-11-exoviha-a-crossplatform-exoskeleton-syst/)
+## [Ora: Real-Time, Long-Context Robot Intelligence]({{ site.baseurl }}/papers/2612.49210/)
 
-**2025-03-03** · Xintao Chao et al. <span class="badge">🎧 Podcast</span> <span class="badge">📌 Archived</span>
+**2026-12-30** · Haoru Xue et al. 
 
-Imitation learning has emerged as a powerful paradigm for robot skills learning. However, traditional data collection systems for dexterous manipulation face challenges, including a lack of balance between acquisition efficiency, consistency, and accuracy. To address these issues, we introduce Exo-V...
+We introduce Ora, a 9B-parameter Realtime Omni Action Model (ROMA), a new paradigm of multimodal, long-context robot foundation models that take text, images, and video as input and autoregressively generate natural-language reasoning and discrete robot actions in a single, interleaved token stream....
 
-[Read more →]({{ site.baseurl }}/papers/manual-2026-06-11-exoviha-a-crossplatform-exoskeleton-syst/)
-
----
-
-## [MoDex: Planning High-Dimensional Dexterous Control via Learning Neural Internal Models]({{ site.baseurl }}/papers/manual-2026-06-11-modex-planning-highdimensional-dexterous/)
-
-**2024-09-17** · Tong Wu et al. <span class="badge">🎧 Podcast</span> <span class="badge">📌 Archived</span>
-
-Controlling hands in high-dimensional action space has been a longstanding challenge, yet humans naturally perform dexterous tasks with ease. In this paper, we draw inspiration from the concept of internal model exhibited in human behavior and reconsider dexterous hands as learnable systems. Specifi...
-
-[Read more →]({{ site.baseurl }}/papers/manual-2026-06-11-modex-planning-highdimensional-dexterous/)
+[Read more →]({{ site.baseurl }}/papers/2612.49210/)
 
 ---
 
